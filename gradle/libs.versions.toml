@@ -1,0 +1,26 @@
+[versions]
+kotlin = "2.1.20"
+ksp = "2.1.20-2.0.0"
+jimmer = "0.9.112"
+jimmerPlugin = "latest.release"
+springBoot = "3.5.5"
+springDependencyManagement = "1.1.7"
+easyexcel = "4.0.3"
+jimmerDdl = "0.0.2"
+
+
+
+[libraries]
+# Dependencies
+jimmer-starter = { module = "org.babyfish.jimmer:jimmer-spring-boot-starter", version.ref = "jimmer" }
+spring-boot-starter = { module = "org.springframework.boot:spring-boot-starter" }
+spring-boot-starter-web = { module = "org.springframework.boot:spring-boot-starter-web" }
+jimmer-ddl = { module = "io.github.honhimw:jimmer-ddl", version.ref = "jimmerDdl" }
+
+[plugins]
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+kotlin-spring = { id = "org.jetbrains.kotlin.plugin.spring", version.ref = "kotlin" }
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+jimmer = { id = "tech.argonariod.gradle-plugin-jimmer", version.ref = "jimmerPlugin" }
+spring-boot = { id = "org.springframework.boot", version.ref = "springBoot" }
+spring-dependency-management = { id = "io.spring.dependency-management", version.ref = "springDependencyManagement" }

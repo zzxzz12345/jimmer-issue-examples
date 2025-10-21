@@ -1,0 +1,25 @@
+import tech.argonariod.gradle.jimmer.JimmerLanguage
+
+plugins {
+    alias(libs.plugins.kotlin.jvm)
+    alias(libs.plugins.ksp)
+    alias(libs.plugins.jimmer)
+}
+
+val jimmerVersion: String by project
+
+jimmer {
+    language = JimmerLanguage.KOTLIN
+    ormCompileOnly = true
+    dto {
+        dirs = mutableListOf("src/main/kotlin")
+        mutable = true
+    }
+    // 设定 jimmer 依赖版本，此处也可以使用 "latest.release" 或 "0.+" 等版本范围表达式
+    version = jimmerVersion
+}
+
+dependencies {
+    implementation(libs.jimmer.starter)
+    implementation(libs.jimmer.ddl)
+}

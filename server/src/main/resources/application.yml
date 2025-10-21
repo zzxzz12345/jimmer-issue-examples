@@ -1,0 +1,12 @@
+jimmer:
+  dialect: org.babyfish.jimmer.sql.dialect.PostgresDialect
+  client:
+    openapi:
+      path: /openapi.yml
+      ui-path: /openapi.html
+    ts:
+      path: /ts.zip
+  show-sql: true
+  language: kotlin
+  inline-sql-variables: true
+  pretty-sql: true

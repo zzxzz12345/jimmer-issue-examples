@@ -1,0 +1,7 @@
+export com.test.model.Model
+
+input ModelFeature {
+    name
+
+    test
+}
